@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="578" viewBox="0 0 850 578" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="486" viewBox="0 0 850 486" role="img" aria-labelledby="title description">
   <title id="title">Stack e ferramentas de João Carlos Vidal</title>
-  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL e SQLite; ORM: Entity Framework, Active Record e Npgsql; testes: xUnit; ferramentas: Git, GitHub Actions e Docker; ecossistema Rails: Hotwire, Devise, Active Storage, Turbo e Stimulus.</desc>
+  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL e SQLite; ORM: Entity Framework, Active Record e Npgsql; testes: xUnit; ferramentas: Git, GitHub Actions e Docker.</desc>
 
   <defs>
     <linearGradient id="scanGradient" x1="0" x2="0" y1="0" y2="1">
@@ -45,14 +45,14 @@
       @keyframes scan {
         0% { transform: translateY(0); opacity: 0; }
         3.33% { transform: translateY(0); opacity: 1; }
-        70% { transform: translateY(454px); opacity: 1; }
-        74.44%,100% { transform: translateY(454px); opacity: 0; }
+        70% { transform: translateY(362px); opacity: 1; }
+        74.44%,100% { transform: translateY(362px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <rect x=".5" y=".5" width="849" height="577" rx="20" fill="#18181B" stroke="#2D2D33"/>
+  <rect x=".5" y=".5" width="849" height="485" rx="20" fill="#18181B" stroke="#2D2D33"/>
 
   <text x="40" y="54" class="mono" font-size="11.5" letter-spacing="2.2" fill="#B7B4FE">
     <tspan font-weight="700">03</tspan><tspan fill="#8E8B85"> — </tspan>STACK &amp; FERRAMENTAS
@@ -220,37 +220,4 @@
     </g>
   </g>
 
-  <line x1="40" x2="810" y1="445" y2="445" class="divider"/>
-
-  <g class="row" style="animation-delay:.40s" aria-label="Ecossistema Rails">
-    <circle cx="47" cy="471" r="7" fill="#FEA195"/>
-    <path d="M43.9 471.2l2.1 2.1 4.2-4.4" fill="none" stroke="#0E0E10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="64" y="475" class="mono row-label" fill="#FEA195">ECOSSISTEMA RAILS</text>
-
-    <g class="pop" style="animation-delay:.87s">
-      <rect x="218" y="456" width="88" height="30" rx="15" class="outline" stroke="#FEA195"/>
-      <circle cx="231" cy="471" r="3.2" fill="#FEA195"/>
-      <text x="262" y="475.5" class="pill-text">Hotwire</text>
-    </g>
-    <g class="pop" style="animation-delay:.91s">
-      <rect x="314" y="456" width="78" height="30" rx="15" class="outline" stroke="#FEA195"/>
-      <circle cx="327" cy="471" r="3.2" fill="#FEA195"/>
-      <text x="353" y="475.5" class="pill-text">Devise</text>
-    </g>
-    <g class="pop" style="animation-delay:.95s">
-      <rect x="400" y="456" width="122" height="30" rx="15" class="outline" stroke="#FEA195"/>
-      <circle cx="413" cy="471" r="3.2" fill="#FEA195"/>
-      <text x="461" y="475.5" class="pill-text">Active Storage</text>
-    </g>
-    <g class="pop" style="animation-delay:.99s">
-      <rect x="530" y="456" width="72" height="30" rx="15" class="outline" stroke="#FEA195"/>
-      <circle cx="543" cy="471" r="3.2" fill="#FEA195"/>
-      <text x="566" y="475.5" class="pill-text">Turbo</text>
-    </g>
-    <g class="pop" style="animation-delay:1.03s">
-      <rect x="218" y="496" width="94" height="30" rx="15" class="outline" stroke="#FEA195"/>
-      <circle cx="231" cy="511" r="3.2" fill="#FEA195"/>
-      <text x="265" y="515.5" class="pill-text">Stimulus</text>
-    </g>
-  </g>
 </svg>
