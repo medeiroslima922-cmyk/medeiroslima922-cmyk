@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="64" viewBox="0 0 202 64" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="card" x1="0" x2="1"><stop stop-color="#0C1B2B"/><stop offset="1" stop-color="#10243A"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#38BDF8" stop-opacity=".2"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI Variable Display','Segoe UI',Arial,sans-serif}.card{animation:enter .55s ease .08s both}.arrow{animation:nudge 1.8s ease-in-out .15s infinite}@keyframes enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g class="card">
+    <rect x=".5" y=".5" width="201" height="63" rx="16" fill="url(#card)" stroke="#1B334A"/>
+    <circle cx="24" cy="32" r="30" fill="url(#glow)"/>
+    <rect x="0" y="14" width="4" height="36" rx="2" fill="#38BDF8"/>
+    <circle cx="29" cy="32" r="15" fill="#38BDF8" fill-opacity=".1" stroke="#38BDF8" stroke-opacity=".5"/>
+    <rect x="21" y="24" width="16" height="16" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="29" y="36.5" font-size="10.5" font-weight="800" fill="#38BDF8" text-anchor="middle">in</text>
+    <text x="54" y="29" font-size="13.5" font-weight="700" fill="#F4F7FB">LinkedIn</text>
+    <text x="54" y="45" font-size="9.5" fill="#7890A8">Perfil profissional</text>
+    <path class="arrow" d="M181 28h8m0 0-3-3m3 3-3 3" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

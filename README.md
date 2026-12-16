@@ -6,9 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carlos-vidal-129b84247/">LinkedIn</a> ·
-  <a href="mailto:medeiroslima922@gmail.com">E-mail</a> ·
-  <a href="https://github.com/medeiroslima922-cmyk/Portf-lio_joao">Portfólio</a>
+  <a href="mailto:medeiroslima922@gmail.com" title="Enviar e-mail para João Carlos"><img src="assets/contacts/email.svg" width="202" alt="E-mail" /></a>
+  <a href="https://www.linkedin.com/in/carlos-vidal-129b84247/" title="Abrir o LinkedIn de João Carlos"><img src="assets/contacts/linkedin.svg" width="202" alt="LinkedIn" /></a>
+  <a href="https://wa.me/5585992806240" title="Conversar com João Carlos pelo WhatsApp"><img src="assets/contacts/whatsapp.svg" width="202" alt="WhatsApp" /></a>
+  <a href="https://github.com/medeiroslima922-cmyk/Portf-lio" title="Conhecer o portfólio de João Carlos"><img src="assets/contacts/portfolio.svg" width="202" alt="Portfólio" /></a>
 </p>
 
 ---
@@ -22,11 +23,11 @@ Meus projetos exploram **C# / .NET** e **Ruby on Rails**, com foco em aplicaçõ
 Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equipe e evoluir na construção de software.
 
 <p align="center">
-  <img src="assets/telemetry.svg" width="100%" alt="Telemetry do GitHub de João Carlos Vidal: 6 repositórios públicos, 119 contribuições em 2026, 4 projetos em destaque, 3 demonstrações apresentadas e distribuição das linguagens dos repositórios públicos." />
+  <img src="assets/telemetry.svg" width="100%" alt="Atividade do GitHub de João Carlos Vidal: 6 repositórios públicos, 119 contribuições em 2026, 4 projetos em destaque, 3 demonstrações apresentadas e distribuição das linguagens dos repositórios públicos." />
 </p>
 
 <p align="center">
-  <img src="assets/toolkit.svg" width="100%" alt="Toolkit de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, SQLite, Active Record, Entity Framework Core, Npgsql, xUnit, Git, GitHub Actions, Docker, Hotwire, Devise, Active Storage, Turbo e Stimulus." />
+  <img src="assets/toolkit.svg" width="100%" alt="Stack e ferramentas de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, SQLite, Active Record, Entity Framework Core, Npgsql, xUnit, Git, GitHub Actions, Docker, Hotwire, Devise, Active Storage, Turbo e Stimulus." />
 </p>
 
 ## Demonstrações de projetos com código privado
@@ -65,11 +66,11 @@ Site institucional para apresentar serviços e projetos de automação residenci
 | :--- | :--- | :--- |
 | [Gerenciador de tarefas](https://github.com/medeiroslima922-cmyk/blog-Rails) | Aplicação com autenticação, cadastro, busca e edição de tarefas, com prioridade e categoria. | Ruby on Rails, Devise, SQLite |
 | [Desafio técnico em C#](https://github.com/medeiroslima922-cmyk/Desafio.tecnico-) | Programa de terminal para cálculo de comissões, movimentação de estoque e juros, com leitura e gravação de JSON. | C#, .NET 8, System.Text.Json |
-| [Portfólio pessoal](https://github.com/medeiroslima922-cmyk/Portf-lio_joao) | Apresentação profissional com seções de habilidades, projetos e contato. | HTML, CSS, JavaScript |
+| [Portfólio pessoal](https://github.com/medeiroslima922-cmyk/Portf-lio) | Apresentação profissional com seções de habilidades, projetos e contato. | HTML, CSS, JavaScript |
 | [JC Porsche](https://github.com/medeiroslima922-cmyk/Projeto-Porsch) | Vitrine de veículos com galeria de imagens, ampliação em modal e contato por WhatsApp. | HTML, CSS, JavaScript |
 
 ## Vamos conversar?
 
 Estou aberto a oportunidades de desenvolvimento e colaboração em projetos.
 
-**[LinkedIn](https://www.linkedin.com/in/carlos-vidal-129b84247/)** · **[medeiroslima922@gmail.com](mailto:medeiroslima922@gmail.com)**
+Fale comigo pelo **[WhatsApp](https://wa.me/5585992806240)**, **[LinkedIn](https://www.linkedin.com/in/carlos-vidal-129b84247/)** ou **[e-mail](mailto:medeiroslima922@gmail.com)**.
