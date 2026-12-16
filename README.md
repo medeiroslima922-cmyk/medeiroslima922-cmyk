@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Sou João Carlos Vidal 👋</h1>
 
 <p align="center">
-  <strong>Desenvolvedor Back-end Júnior · Ruby on Rails · C# / .NET</strong><br />
+  <strong>Desenvolvedor Back-end Júnior · C# / .NET · Ruby on Rails</strong><br />
   Fortaleza, Ceará · Brasil
 </p>
 
@@ -17,47 +17,17 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas na UNINASSAU** e desenvolvo aplicações para transformar necessidades do dia a dia em soluções com código.
 
-Meus projetos exploram **Ruby on Rails** e **C# / .NET**, com foco em aplicações web, APIs REST, bancos de dados relacionais e regras de negócio. Também construo interfaces com HTML, CSS e JavaScript.
+Meus projetos exploram **C# / .NET** e **Ruby on Rails**, com foco em aplicações web, APIs REST, bancos de dados relacionais e regras de negócio. Também construo interfaces com HTML, CSS e JavaScript.
 
 Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equipe e evoluir na construção de software.
 
-## Tecnologias que uso nos projetos
-
-**Back-end**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/ruby/ruby-original.svg" width="40" height="40" alt="Ruby" title="Ruby" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/rails/rails-original-wordmark.svg" width="40" height="40" alt="Ruby on Rails" title="Ruby on Rails" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40" alt=".NET / ASP.NET Core" title=".NET / ASP.NET Core" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/blazor/blazor-original.svg" width="40" height="40" alt="Blazor" title="Blazor" />
+<p align="center">
+  <img src="assets/telemetry.svg" width="100%" alt="Telemetry do GitHub de João Carlos Vidal: 6 repositórios públicos, 119 contribuições em 2026, 4 projetos em destaque, 3 demonstrações apresentadas e distribuição das linguagens dos repositórios públicos." />
 </p>
 
-Ruby · Ruby on Rails · C# · .NET / ASP.NET Core · Blazor
-
-**Interface e bancos de dados**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite" />
+<p align="center">
+  <img src="assets/toolkit.svg" width="100%" alt="Toolkit de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, SQLite, Active Record, Entity Framework Core, Npgsql, xUnit, Git, GitHub Actions, Docker, Hotwire, Devise, Active Storage, Turbo e Stimulus." />
 </p>
-
-HTML · CSS · JavaScript · PostgreSQL · SQLite
-
-**Versionamento e ferramentas presentes nos repositórios**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" />
-</p>
-
-Git · Docker · GitHub Actions
-
-Também trabalho com recursos e bibliotecas como **Active Record**, **Devise**, **Hotwire (Turbo e Stimulus)**, **Entity Framework Core**, **Npgsql** e **xUnit**.
 
 ## Demonstrações de projetos com código privado
 
