@@ -23,7 +23,7 @@ Meus projetos exploram **C# / .NET** e **Ruby on Rails**, com foco em aplicaçõ
 Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equipe e evoluir na construção de software.
 
 <p align="center">
-  <img src="assets/telemetry.svg" width="100%" alt="Atividade do GitHub de João Carlos Vidal: 6 repositórios públicos, 119 contribuições em 2026, 4 projetos em destaque, 3 demonstrações apresentadas e distribuição das linguagens dos repositórios públicos." />
+  <img src="assets/telemetry.svg" width="100%" alt="Atividade do GitHub de João Carlos Vidal: 11 repositórios, sendo 6 públicos e 5 privados; 119 contribuições em 2026; 4 projetos em destaque; 3 demonstrações apresentadas; C# 38%, HTML 22%, Ruby 11%, CSS 8%, JavaScript 6% e outras linguagens 15%." />
 </p>
 
 <p align="center">
