@@ -1,0 +1,25 @@
+name: Avisar atualização da telemetria
+
+on: push
+
+permissions: {}
+
+concurrency:
+  group: notify-profile-telemetry
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Avisar o repositório do perfil
+        env:
+          GH_TOKEN: ${{ secrets.TELEMETRY_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo '::warning::Cadastre o secret TELEMETRY_TOKEN. Consulte scripts/TELEMETRY.md no repositório do perfil.'
+            exit 0
+          fi
+          gh api --method POST repos/medeiroslima922-cmyk/medeiroslima922-cmyk/dispatches -f event_type=telemetry-refresh
