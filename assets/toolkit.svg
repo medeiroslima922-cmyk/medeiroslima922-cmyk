@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="486" viewBox="0 0 850 486" role="img" aria-labelledby="title description">
   <title id="title">Stack e ferramentas de João Carlos Vidal</title>
-  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL e SQLite; ORM: Entity Framework, Active Record e Npgsql; testes: xUnit; ferramentas: Git, GitHub Actions e Docker.</desc>
+  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL; ferramentas: Git, GitHub Actions e Docker.</desc>
 
   <defs>
     <linearGradient id="scanGradient" x1="0" x2="0" y1="0" y2="1">
@@ -151,12 +151,6 @@
       <rect x="218" y="248" width="115" height="30" rx="15" fill="#93C1FE"/>
       <text x="275.5" y="267.5" class="focus-text">PostgreSQL</text>
     </g>
-    <g class="pop" style="animation-delay:.55s">
-      <rect x="341" y="248" width="82" height="30" rx="15" class="outline" stroke="#8EC5F0"/>
-      <circle cx="354" cy="263" r="3.2" fill="#8EC5F0"/>
-      <text x="382" y="267.5" class="pill-text">SQLite</text>
-    </g>
-  </g>
 
   <line x1="40" x2="810" y1="289" y2="289" class="divider"/>
 
@@ -170,18 +164,13 @@
       <circle cx="231" cy="315" r="3.2" fill="#B7B4FE"/>
       <text x="285.5" y="319.5" class="pill-text">Entity Framework</text>
     </g>
+    
     <g class="pop" style="animation-delay:.63s">
       <rect x="361" y="300" width="116" height="30" rx="15" class="outline" stroke="#FEA196"/>
       <circle cx="374" cy="315" r="3.2" fill="#FEA196"/>
       <text x="419" y="319.5" class="pill-text">Active Record</text>
     </g>
-    <g class="pop" style="animation-delay:.67s">
-      <rect x="485" y="300" width="82" height="30" rx="15" class="outline" stroke="#8EC5F0"/>
-      <circle cx="498" cy="315" r="3.2" fill="#8EC5F0"/>
-      <text x="526" y="319.5" class="pill-text">Npgsql</text>
-    </g>
-  </g>
-
+    
   <line x1="40" x2="810" y1="341" y2="341" class="divider"/>
 
   <g class="row" style="animation-delay:.30s" aria-label="Testes">
@@ -189,12 +178,6 @@
     <path d="M43.9 367.2l2.1 2.1 4.2-4.4" fill="none" stroke="#0E0E10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="64" y="371" class="mono row-label" fill="#FE98CC">TESTES</text>
 
-    <g class="pop" style="animation-delay:.71s">
-      <rect x="218" y="352" width="75" height="30" rx="15" class="outline" stroke="#FE98CC"/>
-      <circle cx="231" cy="367" r="3.2" fill="#FE98CC"/>
-      <text x="255.5" y="371.5" class="pill-text">xUnit</text>
-    </g>
-  </g>
 
   <line x1="40" x2="810" y1="393" y2="393" class="divider"/>
 
@@ -213,10 +196,7 @@
       <circle cx="294" cy="419" r="3.2" fill="#93C1FE"/>
       <text x="342.5" y="423.5" class="pill-text">GitHub Actions</text>
     </g>
-    <g class="pop" style="animation-delay:.83s">
-      <rect x="412" y="404" width="80" height="30" rx="15" class="outline" stroke="#86C4FE"/>
-      <circle cx="425" cy="419" r="3.2" fill="#86C4FE"/>
-      <text x="452" y="423.5" class="pill-text">Docker</text>
+    
     </g>
   </g>
 
