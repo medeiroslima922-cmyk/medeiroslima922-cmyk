@@ -27,7 +27,7 @@ Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equ
 </p>
 
 <p align="center">
-  <img src="assets/toolkit.svg" width="100%" alt="Stack e ferramentas de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, SQLite, Active Record, Entity Framework Core, Npgsql, xUnit, Git, GitHub Actions, Docker." />
+  <img src="assets/toolkit.svg" width="100%" alt="Stack e ferramentas de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, SQLite, Active Record, Entity Framework Core, Git, GitHub Actions." />
 </p>
 
 ## Demonstrações de projetos com código privado
@@ -36,7 +36,7 @@ Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equ
 
 Dashboard para acompanhar notícias do setor elétrico, com manchetes, últimas notícias, filtros e detalhes. A aplicação reúne coleta de feeds RSS/Atom, classificação de notícias e persistência em banco de dados.
 
-**Tecnologias:** C#, .NET 10, ASP.NET Core, Blazor, Entity Framework Core e PostgreSQL. Testes com xUnit.
+**Tecnologias:** C#, .NET 10, ASP.NET Core, Blazor, Entity Framework Core e PostgreSQL.
 
 **Código-fonte privado.**
 
