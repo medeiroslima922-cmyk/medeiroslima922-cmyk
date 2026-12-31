@@ -27,7 +27,7 @@ Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equ
 </p>
 
 <p align="center">
-  <img src="assets/toolkit.svg" width="100%" alt="Stack e ferramentas de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, Active Record, Entity Framework, Git e GitHub Actions." />
+  <img src="assets/toolkit-v2.svg" width="100%" alt="Stack e ferramentas de João Carlos Vidal: C# e .NET, Ruby on Rails, ASP.NET Core, Blazor, HTML5, CSS3, JavaScript, APIs REST, JSON, PostgreSQL, Active Record, Entity Framework, Git e GitHub Actions." />
 </p>
 
 ## Demonstrações de projetos com código privado
