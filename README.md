@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Sou João Carlos Vidal 👋</h1>
 
 <p align="center">
-  <strong>Desenvolvedor Back-end Júnior · C# / .NET · Ruby on Rails</strong><br />
+  <strong>Desenvolvedor Back-end Júnior · Ruby on Rails / C# / .NET · </strong><br />
   Fortaleza, Ceará · Brasil
 </p>
 
