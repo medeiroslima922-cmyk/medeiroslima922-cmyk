@@ -23,7 +23,7 @@ Meus projetos exploram **C# / .NET** e **Ruby on Rails**, com foco em aplicaçõ
 Busco uma oportunidade como **desenvolvedor júnior**, para contribuir com a equipe e evoluir na construção de software.
 
 <p align="center">
-  <img src="assets/telemetry.svg" width="100%" alt="5 repositórios públicos; 139 contribuições em 2026, conforme o calendário do GitHub; 4 projetos em destaque e 3 demonstrações. Linguagens nos repositórios públicos: HTML 27%, Ruby 27%, JavaScript 22%, CSS 21%, Dockerfile 2%, Outras 1%." />
+  <img src="assets/telemetry.svg" width="100%" alt="5 repositórios públicos; 140 contribuições em 2026, conforme o calendário do GitHub; 4 projetos em destaque e 3 demonstrações. Linguagens nos repositórios públicos: HTML 27%, Ruby 27%, JavaScript 22%, CSS 21%, Dockerfile 2%, Outras 1%." />
 </p>
 
 <p align="center">
