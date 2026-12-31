@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="486" viewBox="0 0 850 486" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="434" viewBox="0 0 850 434" role="img" aria-labelledby="title description">
   <title id="title">Stack e ferramentas de João Carlos Vidal</title>
-  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL; ferramentas: Git, GitHub Actions e Docker.</desc>
+  <desc id="description">Back-end: C# e .NET, Ruby on Rails, ASP.NET Core e Blazor; interface: HTML5, CSS3 e JavaScript; APIs: REST e JSON; dados: PostgreSQL; persistência: Entity Framework e Active Record; ferramentas: Git e GitHub Actions.</desc>
 
   <defs>
     <linearGradient id="scanGradient" x1="0" x2="0" y1="0" y2="1">
@@ -45,14 +45,14 @@
       @keyframes scan {
         0% { transform: translateY(0); opacity: 0; }
         3.33% { transform: translateY(0); opacity: 1; }
-        70% { transform: translateY(362px); opacity: 1; }
-        74.44%,100% { transform: translateY(362px); opacity: 0; }
+        70% { transform: translateY(310px); opacity: 1; }
+        74.44%,100% { transform: translateY(310px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <rect x=".5" y=".5" width="849" height="485" rx="20" fill="#18181B" stroke="#2D2D33"/>
+  <rect x=".5" y=".5" width="849" height="433" rx="20" fill="#18181B" stroke="#2D2D33"/>
 
   <text x="40" y="54" class="mono" font-size="11.5" letter-spacing="2.2" fill="#B7B4FE">
     <tspan font-weight="700">03</tspan><tspan fill="#8E8B85"> — </tspan>STACK &amp; FERRAMENTAS
@@ -151,6 +151,7 @@
       <rect x="218" y="248" width="115" height="30" rx="15" fill="#93C1FE"/>
       <text x="275.5" y="267.5" class="focus-text">PostgreSQL</text>
     </g>
+  </g>
 
   <line x1="40" x2="810" y1="289" y2="289" class="divider"/>
 
@@ -170,34 +171,26 @@
       <circle cx="374" cy="315" r="3.2" fill="#FEA196"/>
       <text x="419" y="319.5" class="pill-text">Active Record</text>
     </g>
-    
+  </g>
+
   <line x1="40" x2="810" y1="341" y2="341" class="divider"/>
 
-  <g class="row" style="animation-delay:.30s" aria-label="Testes">
-    <circle cx="47" cy="367" r="7" fill="#FE98CC"/>
-    <path d="M43.9 367.2l2.1 2.1 4.2-4.4" fill="none" stroke="#0E0E10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="64" y="371" class="mono row-label" fill="#FE98CC">TESTES</text>
-
-
-  <line x1="40" x2="810" y1="393" y2="393" class="divider"/>
-
   <g class="row" style="animation-delay:.35s" aria-label="CI CD e ferramentas">
-    <circle cx="47" cy="419" r="7" fill="#8EC2FD"/>
-    <path d="M43.9 419.2l2.1 2.1 4.2-4.4" fill="none" stroke="#0E0E10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="64" y="423" class="mono row-label" fill="#8EC2FD">DEVOPS &amp; AUTOMAÇÃO</text>
+    <circle cx="47" cy="367" r="7" fill="#8EC2FD"/>
+    <path d="M43.9 367.2l2.1 2.1 4.2-4.4" fill="none" stroke="#0E0E10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="371" class="mono row-label" fill="#8EC2FD">DEVOPS &amp; AUTOMAÇÃO</text>
 
     <g class="pop" style="animation-delay:.75s">
-      <rect class="focus-glow" x="216" y="402" width="59" height="34" rx="17" fill="none" stroke="#E8A87C" stroke-width="2"/>
-      <rect x="218" y="404" width="55" height="30" rx="15" fill="#E8A87C"/>
-      <text x="245.5" y="423.5" class="focus-text">Git</text>
+      <rect class="focus-glow" x="216" y="350" width="59" height="34" rx="17" fill="none" stroke="#E8A87C" stroke-width="2"/>
+      <rect x="218" y="352" width="55" height="30" rx="15" fill="#E8A87C"/>
+      <text x="245.5" y="371.5" class="focus-text">Git</text>
     </g>
     <g class="pop" style="animation-delay:.79s">
-      <rect x="281" y="404" width="123" height="30" rx="15" class="outline" stroke="#93C1FE"/>
-      <circle cx="294" cy="419" r="3.2" fill="#93C1FE"/>
-      <text x="342.5" y="423.5" class="pill-text">GitHub Actions</text>
+      <rect x="281" y="352" width="123" height="30" rx="15" class="outline" stroke="#93C1FE"/>
+      <circle cx="294" cy="367" r="3.2" fill="#93C1FE"/>
+      <text x="342.5" y="371.5" class="pill-text">GitHub Actions</text>
     </g>
     
-    </g>
   </g>
 
 </svg>
